@@ -1,0 +1,29 @@
+{
+  "name": "Spellstorm: Magic Sandbox",
+  "short_name": "Spellstorm",
+  "description": "A 3D magic battle sandbox. Thirteen spells with three power levels, a medieval town and a neon city to wreck, missions, monsters and cheats.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": [
+    "fullscreen",
+    "standalone"
+  ],
+  "orientation": "any",
+  "background_color": "#0b0614",
+  "theme_color": "#120a22",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
